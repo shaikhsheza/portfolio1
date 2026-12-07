@@ -29,6 +29,13 @@ nav, header {
     width: 50%;
 }
 
+.firstcontent {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 1rem;
+    background-color: lightgrey;
+}
+
 main {
     display: flex;
     flex-direction: column;
@@ -39,10 +46,20 @@ main {
 .midcontent {
     display: flex;
     flex-direction: row;
+    padding: 1rem 1rem;
 }
 
 section {
     display: flex;
+    flex-direction: column;
     justify-content: center;
+    align-items: center;
     width: 50%;
+}
+
+.lastcontent {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 1rem;
+    background-color: lightgrey;
 }
