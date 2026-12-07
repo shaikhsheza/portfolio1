@@ -29,7 +29,7 @@ nav, header {
     width: 50%;
 }
 
-.content {
+main {
     display: flex;
     flex-direction: column;
     width: 100%;
@@ -39,4 +39,10 @@ nav, header {
 .midcontent {
     display: flex;
     flex-direction: row;
+}
+
+section {
+    display: flex;
+    justify-content: center;
+    width: 50%;
 }
