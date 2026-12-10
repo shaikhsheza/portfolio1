@@ -15,7 +15,7 @@ html, body {
     display: flex;
     flex-direction: column;
     width: 45rem;
-    margin: 0 auto;
+    margin: auto;
 }
 
 .home {
@@ -24,6 +24,7 @@ html, body {
     border: 2px #000000 solid;
     border-radius: 8px;
     padding: 1rem;
+    margin: 0rem 0rem 3rem 0rem;
 }
 
 .homeimg {
@@ -37,4 +38,17 @@ html, body {
     display: flex;
     flex-direction: column;
     width: 65%;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    border: 2px #000000 solid;
+    border-radius: 8px;
+    margin: 1rem 0rem;
+    padding: 1rem;
+}
+
+section ul {
+    padding-left: 3rem;
 }
