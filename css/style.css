@@ -3,13 +3,38 @@
     padding: 0px;
 }
 
-html, body{
+html, body {
     height: 100%;
     width: 100%;
     font-size: 1;
     font-family: "M PLUS Rounded 1c", sans-serif;
+    padding: 1rem;
 }
 
-ul {
-    padding: 0rem 0rem 0rem 3rem;
+.page {
+    display: flex;
+    flex-direction: column;
+    width: 45rem;
+    margin: 0 auto;
+}
+
+.home {
+    display: flex;
+    flex-direction: row;
+    border: 2px #000000 solid;
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+.homeimg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 35%;
+}
+
+.homemain {
+    display: flex;
+    flex-direction: column;
+    width: 65%;
 }
