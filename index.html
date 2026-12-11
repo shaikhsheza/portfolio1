@@ -7,6 +7,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=M+PLUS+Rounded+1c&display=swap" rel="stylesheet"/>
+    <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
     <link rel="stylesheet" type="text/css" href="css/style.css"/>
 </head>
 
@@ -14,7 +16,8 @@
     <div class="page">
         <div class="home">
             <div class="homeimg">
-                <p>[img go here]</p>
+                <p>(pretend it's me)</p>
+                <img src="https://images.ctfassets.net/ub3bwfd53mwy/5WFv6lEUb1e6kWeP06CLXr/acd328417f24786af98b1750d90813de/4_Image.jpg?w=750" alt="cat" height="200">
             </div>
             <div class="homemain">
             <header>
@@ -23,6 +26,7 @@
                 <h2>ABOUT ME</h2>
             </header>
             <p>Hi, my name is Sheza, I'm currently a senior at CRLS. This is my website for my Computer Science 2 class. I'm interested in studying computing and a little bit of humanities in the future! (But I will mostly focus on CS in this portfolio.) In my free time, I enjoy playing videogames, drawing, and watching sports.</p>
+            <!--
             <br>
             <nav>
                 <div class="navbuttons">
@@ -33,13 +37,19 @@
                     </ul>
                 </div>
             </nav>
+            -->
             </div>
         </div>
         <section>
             <h2 style="margin-bottom: 0.5rem;">Skills</h2>
             <h3>Programming Skills:</h3>
-            <p>[icons will be above here]</p>
-            <ul style="display: flex; flex-direction: row; gap: 3rem; list-style: none; margin-bottom: 1rem;">
+            <ul style="display: flex; flex-direction: row; width: 80%; justify-content: space-around; list-style: none; padding-left: 0rem; margin: 0.5rem 1rem 1rem 0rem;">
+                <li><ion-icon name="logo-python"></ion-icon></li>
+                <li><ion-icon name="logo-javascript"></ion-icon></li>
+                <li><ion-icon name="logo-html5"></ion-icon></li>
+                <li><ion-icon name="logo-css3"></ion-icon></li>
+            </ul>
+            <ul style="display: flex; flex-direction: row; width: 78%; justify-content: space-around; list-style: none; padding-left: 0rem; margin: 0rem 1rem 1rem 0rem;">
                 <li>Python</li>
                 <li>JavaScript</li>
                 <li>HTML</li>
@@ -83,12 +93,15 @@
         </section>
         <section>
             <h2 style="margin-bottom: 0.5rem;">Projects</h2>
-            <p>[i may put art, past cs projects, or ap lang projects here.]</p>
+            <p>Here is a clip of my Pong game that I made in APCSP. Two players control each paddle, and their scores are displayed on the paddle itself. They can go on forever...!</p>
+            <video width="auto" height="300" controls style="margin: 1rem auto; border: 2px #000000 solid; border-radius: 4px;">
+                <source src="../media/pongproject.mp4" type="video/mp4">
+            </video>
         </section>
         <footer>
             <h4>My Contact</h4>
-            <p>(ICON) School Email: 27sshaikh@cpsd.us</p>
-            <p>(ICON) Github: shaikhsheza</p>
+            <p><ion-icon name="send" style="font-size: 1.5rem;"></ion-icon> School Email: <a href="mailto:27sshaikh@cpsd.us" id="email">27sshaikh@cpsd.us</a></p>
+            <p><ion-icon name="logo-github" style="font-size: 1.5rem;"></ion-icon> Github: <a href="https://github.com/shaikhsheza" id="github">shaikhsheza</p>
         </footer>
     </div>
 </body>
