@@ -20,7 +20,7 @@
                 <img src="https://images.ctfassets.net/ub3bwfd53mwy/5WFv6lEUb1e6kWeP06CLXr/acd328417f24786af98b1750d90813de/4_Image.jpg?w=750" alt="cat" height="200">
             </div>
             <div class="homemain">
-            <header>
+            <header id="about">
                 <h1>Sheza's Portfolio 1</h1>
                 <br>
                 <h2>ABOUT ME</h2>
@@ -31,30 +31,37 @@
             <nav>
                 <div class="navbuttons">
                     <ul style="display: flex; flex-direction: row; gap: 3rem; list-style: none;">
-                        <li>Skills + Experience</li>
-                        <li>Education</li>
-                        <li>Projects</li>
+                        <a href="#skills"><li>Skills + Experience</li></a>
+                        <a href="#edu"><li>Education</li></a>
+                        <a href="#projects"><li>Projects</li></a>
                     </ul>
                 </div>
             </nav>
             -->
             </div>
         </div>
-        <section>
-            <h2 style="margin-bottom: 0.5rem;">Skills</h2>
+        <hr class="mainbreak">
+        <section id="skills">
+            <h2 class="margin05">Skills</h2>
             <h3>Programming Skills:</h3>
-            <ul style="display: flex; flex-direction: row; width: 80%; justify-content: space-around; list-style: none; padding-left: 0rem; margin: 0.5rem 1rem 1rem 0rem;">
-                <li><ion-icon name="logo-python"></ion-icon></li>
-                <li><ion-icon name="logo-javascript"></ion-icon></li>
-                <li><ion-icon name="logo-html5"></ion-icon></li>
-                <li><ion-icon name="logo-css3"></ion-icon></li>
-            </ul>
-            <ul style="display: flex; flex-direction: row; width: 78%; justify-content: space-around; list-style: none; padding-left: 0rem; margin: 0rem 1rem 1rem 0rem;">
-                <li>Python</li>
-                <li>JavaScript</li>
-                <li>HTML</li>
-                <li>CSS</li>
-            </ul>
+            <div class="progskill">
+                <div class="langitem">
+                <ion-icon name="logo-python" class="psicon"></ion-icon>
+                <p>Python</p>
+                </div>
+                <div class="langitem">
+                <ion-icon name="logo-javascript" class="psicon"></ion-icon>
+                <p>JavaScript</p>
+                </div>
+                <div class="langitem">
+                <ion-icon name="logo-html5" class="psicon"></ion-icon>
+                <p>HTML</p>
+                </div>
+                <div class="langitem">
+                <ion-icon name="logo-css3" class="psicon"></ion-icon>
+                <p>CSS</p>
+                </div>
+            </div>
             <h3>Workplace Ethics:</h3>
             <ul style="margin-bottom: 1rem;">
                 <li>Works well both independently and in collaboration</li>
@@ -66,9 +73,9 @@
             <ul style="margin-bottom: 1.5rem;">
                 <li>Art (but I'm still improving and embarrassed to show any...)</li>
                 <li>Communication and discussion (from years of arguing about cognitive science online.)</li>
-                <li>Languages: [i'll figure out the wording later]</li>
+                <li>Languages: I'm fluent in English and Gujarati, competent in Mandarin (currently studying), and I just plan on learning more.</li>
             </ul>
-            <h2 style="margin-bottom: 0.5rem;">Experience</h2>
+            <h2 class="margin05">Experience</h2>
             <ul>
                 <li>Mbadika (MLabs)</li>
                 <p>Worked as an MSYEP intern for 2 years, learning how to design fabric science products and managing a team.</p>
@@ -76,8 +83,8 @@
                 <p>Also as an MSYEP intern, I worked at a vocational summer camp, assisting counselors and being able to learn about architecture, game design, and team planning alongside the students.</p>
             </ul>
         </section>
-        <section>
-            <h2 style="margin-bottom: 0.5rem;">Education</h2>
+        <section id="edu">
+            <h2 class="margin05">Education</h2>
             <h3 style="margin-bottom: 0.25rem;">Cambridge Rindge & Latin School (CRLS)</h3>
             <p>Class of 2027</p>
             <p>Unweighted GPA: 92.3/100, SAT: 1370</p>
@@ -91,18 +98,19 @@
                 <li>AP World History (ongoing grade: A+)</li>
             </ul>
         </section>
-        <section>
-            <h2 style="margin-bottom: 0.5rem;">Projects</h2>
+        <section id="projects">
+            <h2 class="margin05">Projects</h2>
             <p>Here is a clip of my Pong game that I made in APCSP. Two players control each paddle, and their scores are displayed on the paddle itself. They can go on forever...!</p>
-            <video width="auto" height="300" controls style="margin: 1rem auto; border: 2px #589ba1 solid; border-radius: 4px;">
+            <video width="auto" height="300" controls class="pong">
                 <source src="../media/pongproject.mp4" type="video/mp4">
             </video>
         </section>
         <footer>
             <h4>My Contact</h4>
-            <p><ion-icon name="send" style="font-size: 1.5rem;"></ion-icon> School Email: <a href="mailto:27sshaikh@cpsd.us" id="email">27sshaikh@cpsd.us</a></p>
-            <p><ion-icon name="logo-github" style="font-size: 1.5rem;"></ion-icon> Github: <a href="https://github.com/shaikhsheza" id="github">shaikhsheza</p>
+            <p><ion-icon name="send" class="contacts"></ion-icon> School Email: <a href="mailto:27sshaikh@cpsd.us" id="email">27sshaikh@cpsd.us</a></p>
+            <p><ion-icon name="logo-github" class="contacts"></ion-icon> Github: <a href="https://github.com/shaikhsheza" id="github">shaikhsheza</p>
         </footer>
+        <hr class="mainbreak">
     </div>
 </body>
 </html>

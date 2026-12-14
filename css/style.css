@@ -6,11 +6,12 @@
 html, body {
     height: 100%;
     width: 100%;
+    scroll-behavior: smooth;
     font-size: 1;
     font-family: "M PLUS Rounded 1c", sans-serif;
     line-height: 1.6;
-    padding: 1rem;
-    background-color: #172214;
+    padding: 1rem 0rem;
+    background-color: #122413;
 }
 
 .page {
@@ -23,11 +24,10 @@ html, body {
 .home {
     display: flex;
     flex-direction: row;
-    border: 2px #94be84 solid;
+    border: 2px #72bb7e solid;
     border-radius: 8px;
     padding: 1rem 2rem 1.5rem 1rem;
-    margin: 0rem 0rem 3rem 0rem;
-    background-color: #f7f8ef;
+    background-color: #fdfff2;
 }
 
 .homeimg {
@@ -44,71 +44,113 @@ html, body {
     width: 65%;
 }
 
+.psicon {
+    color: #1e361f;
+    font-size: 3rem;
+    vertical-align: middle;
+    padding-bottom: 0.5rem;
+}
+
+.progskill {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    margin: 0.5rem 2rem;
+    gap: 5rem;
+}
+
+.langitem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.mainbreak {
+    border: 1px #72bb7e60 dashed;
+    margin: 2rem; 
+}
+
 section {
     display: flex;
     flex-direction: column;
-    border: 2px #94be84 solid;
+    border: 2px #72bb7e solid;
     border-radius: 8px;
     margin: 1rem 0rem;
     padding: 1rem 1.5rem;
-    background-color: #f7f8ef;
+    background-color: #fdfff2;
 }
 
 section ul {
     padding-left: 3rem;
+    padding-bottom: 0.5rem;
 }
 
 footer {
     display: flex;
     flex-direction: column;
     align-items: center;
-    border: 2px #94be84 solid;
+    border: 2px #72bb7e solid;
     border-radius: 8px;
     width: 70%;
     margin: 1rem auto;
     padding: 0.5rem;
-    background-color: #f7f8ef;
-}
-
-ion-icon {
-    color: #172214;
-    font-size: 3rem;
-    vertical-align: middle;
+    background-color: #fdfff2;
 }
 
 h1 {
     font-size: 2.027rem;
-    color: #589ba1;
+    color: #50aaaa;
 }
 
 h2 {
     font-size: 1.802rem;
-    color: #b98410;
+    color: #c57d12;
 }
 
 h3 {
     font-size: 1.602rem;
-    color: #335f40;
+    color: #267451;
 }
 
 h4 {
     font-size: 1.424rem;
-    color: #343861;
+    color: #267451;
 }
 
 p, ul, li {
     font-size: 1rem;
-    color: #172214;
+    color: #122413;
+}
+
+ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding-left: 0rem;
 }
 
 a:link{
-    color: #2e5e9c;
+    color: #1a6977;
 }
 
 a:visited{
-    color: #74438b;
+    color: #27418a;
 }
 
 a:hover{
-    color: #a7465e;
+    color: #583492;
+}
+
+.margin05 {
+    margin-bottom: 0.5rem;
+}
+
+.pong {
+    margin: 1rem auto;
+    border: 2px #50aaaa solid;
+    border-radius: 4px;
+}
+
+.contacts {
+    font-size: 1.5rem;
 }
