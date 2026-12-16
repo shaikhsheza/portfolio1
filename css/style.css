@@ -1,6 +1,7 @@
 *{
     margin: 0px;
     padding: 0px;
+    box-sizing: border-box
 }
 
 html, body {
@@ -14,19 +15,30 @@ html, body {
     background-color: #122413;
 }
 
+.guard {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    width: 100%;
+    padding: 1rem 2rem;
+    margin: auto;
+}
+
 .page {
     display: flex;
     flex-direction: column;
-    width: 45rem;
+    max-width: 45rem;
     margin: auto;
 }
 
 .home {
     display: flex;
     flex-direction: row;
+    width: 100%;
     border: 2px #72bb7e solid;
     border-radius: 8px;
-    padding: 1rem 2rem 1.5rem 1rem;
+    gap: 2rem;
+    padding: 1rem 2rem;
     background-color: #fdfff2;
 }
 
@@ -35,13 +47,18 @@ html, body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    width: 35%;
+}
+
+.catimg {
+    width: 100%;
+    border: 2px #72bb7e solid;
+    border-radius: 4px;
 }
 
 .homemain {
     display: flex;
     flex-direction: column;
-    width: 65%;
+    flex: 2.5
 }
 
 .psicon {
@@ -73,6 +90,7 @@ html, body {
 section {
     display: flex;
     flex-direction: column;
+    width: 100%;
     border: 2px #72bb7e solid;
     border-radius: 8px;
     margin: 1rem 0rem;
@@ -145,6 +163,10 @@ a:hover{
     margin-bottom: 0.5rem;
 }
 
+.margin75 {
+    margin-bottom: 0.75rem;
+}
+
 .pong {
     margin: 1rem auto;
     border: 2px #50aaaa solid;
@@ -152,5 +174,18 @@ a:hover{
 }
 
 .contacts {
+    color: #1e361f;
     font-size: 1.5rem;
+    vertical-align: middle;
+}
+
+@media (max-width: 700px) {
+    .page {max-width: 100%;}
+    h1 {font-size: clamp(1.476rem, 1.1087rem + 1.8367vw, 2.027rem);}
+    h2 {font-size: clamp(1.383rem, 1.1037rem + 1.3967vw, 1.802rem);}
+    h3 {font-size: clamp(1.296rem, 1.092rem + 1.02vw, 1.602rem);}
+    h4 {font-size: clamp(1.215rem, 1.0757rem + 0.6967vw, 1.424rem);}
+    p {font-size: clamp(0.937rem, 0.895rem + 0.21vw, 1rem);}
+    .home {flex-direction: column-reverse; gap: 1rem;}
+    .catimg {object-fit: cover; object-position: top;}
 }
