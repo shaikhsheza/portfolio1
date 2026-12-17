@@ -62,18 +62,19 @@ html, body {
 }
 
 .psicon {
+    display: flex;
     color: #1e361f;
     font-size: 3rem;
-    vertical-align: middle;
     padding-bottom: 0.5rem;
 }
 
 .progskill {
     display: flex;
     flex-direction: row;
-    align-items: flex-start;
+    justify-content: space-around;
+    align-items: flex-end;
     margin: 0.5rem 2rem;
-    gap: 5rem;
+    gap: 2rem;
 }
 
 .langitem {
@@ -106,12 +107,13 @@ section ul {
 footer {
     display: flex;
     flex-direction: column;
+    justify-content: center;
     align-items: center;
     border: 2px #72bb7e solid;
     border-radius: 8px;
     width: 70%;
     margin: 1rem auto;
-    padding: 0.5rem;
+    padding: 0.5rem 1rem;
     background-color: #fdfff2;
 }
 
@@ -123,6 +125,7 @@ h1 {
 h2 {
     font-size: 1.802rem;
     color: #c57d12;
+    text-decoration: underline #c57d1270;
 }
 
 h3 {
@@ -168,9 +171,17 @@ a:hover{
 }
 
 .pong {
-    margin: 1rem auto;
+    display: flex;
+    justify-content: center;
     border: 2px #50aaaa solid;
     border-radius: 4px;
+    height: 70%;
+    width: 70%;
+    margin: 1rem auto;
+}
+
+.itatext {
+    font-style: italic
 }
 
 .contacts {
@@ -188,4 +199,6 @@ a:hover{
     p {font-size: clamp(0.937rem, 0.895rem + 0.21vw, 1rem);}
     .home {flex-direction: column-reverse; gap: 1rem;}
     .catimg {object-fit: cover; object-position: top;}
+    .psicon {font-size: clamp(2rem, 1.1579rem + 4.2105vw, 3rem);}
+    footer {width: clamp(21rem, 70%, 70%);}
 }
