@@ -61,6 +61,25 @@ html, body {
     flex: 2.5
 }
 
+nav {
+    display: flex;
+    flex-direction: column;
+    border: 2px #72bb7e solid;
+    border-radius: 8px;
+    width: 70%;
+    margin: 1rem auto;
+    padding: 0.5rem 1rem;
+    background-color: #fdfff2;
+}
+
+.navbuttons {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+
 .psicon {
     display: flex;
     color: #1e361f;
@@ -199,6 +218,8 @@ a:hover{
     p {font-size: clamp(0.937rem, 0.895rem + 0.21vw, 1rem);}
     .home {flex-direction: column-reverse; gap: 1rem;}
     .catimg {object-fit: cover; object-position: top;}
+    nav {width: 14rem;}
+    .navbuttons {flex-direction: column; gap: 0.25rem;}
     .psicon {font-size: clamp(2rem, 1.1579rem + 4.2105vw, 3rem);}
     footer {width: clamp(21rem, 70%, 70%);}
 }
