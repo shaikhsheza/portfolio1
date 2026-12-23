@@ -80,6 +80,16 @@ nav {
     gap: 3rem;
 }
 
+.navicons {
+    display: none;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    font-size: 2rem;
+    padding-top: 0.5rem;
+}
+
 .psicon {
     display: flex;
     color: #1e361f;
@@ -218,11 +228,9 @@ a:hover{
     p {font-size: clamp(0.937rem, 0.895rem + 0.21vw, 1rem);}
     .home {flex-direction: column-reverse; gap: 1rem;}
     .catimg {object-fit: cover; object-position: top;}
-    nav {width: 14rem;}
-    .navbuttons {flex-direction: column; gap: 0.25rem;}
+    nav {width: 15rem; padding: 0rem;}
+    .navbuttons {display: none;}
+    .navicons {display: flex;}
     .psicon {font-size: clamp(2rem, 1.1579rem + 4.2105vw, 3rem);}
     footer {width: clamp(21rem, 70%, 70%);}
 }
-
-/* 
-css upload fix
